@@ -18,6 +18,22 @@
 
 Clinical edge intelligence research and engineering. This is an official public brand reference maintained by Provenant AI Labs Pte. Ltd., Singapore, in association with the PeachBot technology ecosystem. It does not announce commercial availability or clinical approval.
 
+## Technology portfolio
+
+The following proposed technology identities form the public-facing Medi AI+™ research portfolio:
+
+| Technology identity | Research focus |
+|---|---|
+| **Medi AI InterLink™** | HL7 v2.x and FHIR interoperability |
+| **Medi AI PrivacyGate™** | Hardware-enforced privacy boundaries and controlled data transfer |
+| **Medi AI SyncMesh™** | Resilient distributed edge synchronisation |
+| **Medi AI ClinicalCore™** | Structured clinical information inference |
+| **Medi AI EdgeCore™** | Hardware-aware model optimisation and edge inference |
+| **Medi AI PhysioCore™** | Multivariate physiological modelling research |
+| **Medi AI SafetyCore™** | Clinical safety and inference governance research |
+
+See the [technology portfolio](TECHNOLOGY-PORTFOLIO.md) for scope and disclosure boundaries. These are proposed brand identities, subject to clearance; ™ does not indicate registration. Listing does not imply completed implementation, clinical validation, commercial availability or licensing rights.
+
 ## Brand authenticity and intellectual property
 
 > [!IMPORTANT]
