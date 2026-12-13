@@ -51,7 +51,7 @@ The diagram describes logical relationships, not a physical wiring diagram or a 
 
 ## Intellectual property and status
 
-This is a conceptual public-facing research architecture, not a release of software, weights, schematics, algorithms, patient data or proprietary implementation specifications. The proposed technology identities are subject to clearance; ™ does not signify registered trademark status. No implementation or clinical validation, regulatory approval, commercial availability, ownership transfer or licence is implied. Background IP rights remain with their respective legal owners.
+This is a conceptual public-facing research architecture, not a release of software, weights, schematics, algorithms, patient data or proprietary implementation specifications. The proposed technology identities are subject to clearance; ™ does not signify registered trademark status. No implementation or clinical validation, regulatory approval, commercial availability, ownership transfer or licence is implied. Medi AI+™ and its underlying Provenant-owned proprietary technology assets remain the property of Provenant AI Labs Pte. Ltd. Project-specific integration through defined interfaces does not transfer ownership or grant an implied licence. Third-party materials remain subject to their applicable rights.
 
 See [Technology portfolio](TECHNOLOGY-PORTFOLIO.md) and [README](README.md).
 
