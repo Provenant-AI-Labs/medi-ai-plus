@@ -16,7 +16,7 @@ These are proposed technology identities and repository names; listing does not 
 
 ## Disclosure boundary
 
-This portfolio identifies research directions at a high level only. No implementation, source code, model weights, datasets, schematics, filtering policies, algorithm details, clinical performance claims, partner information, or licensing rights are disclosed. Background IP ownership and licensing authority must be verified against the internal asset register before any collaborative research agreement. Any new foreground IP is subject to the applicable project agreement.
+This portfolio identifies research directions at a high level only. No implementation, source code, model weights, datasets, schematics, filtering policies, algorithm details, clinical performance claims, partner information, or licensing rights are disclosed. Medi AI+™ and Provenant's underlying proprietary technology assets are owned by Provenant AI Labs Pte. Ltd. Collaboration through selected components or defined interfaces does not transfer ownership of the portfolio or grant any implied licence. Third-party materials remain subject to applicable rights and licences; research maturity is independent of ownership. Any project-specific licensing must be expressly agreed. Any new foreground IP is subject to the applicable project agreement.
 
 Official organisation: https://github.com/Provenant-AI-Labs
 
